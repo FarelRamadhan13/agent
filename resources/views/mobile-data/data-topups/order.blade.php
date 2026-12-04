@@ -26,7 +26,7 @@
                             );
                             return found ? [found.id, found.name] : [0,'Unknown'];
                         },
-
+                        
                         dataPackages: @js($dataPackages),
                         dataPackageProvider: [],
                         selectedDataPackage: null,
